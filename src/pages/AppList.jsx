@@ -49,7 +49,7 @@ const AppList = () => {
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4">
+      {/* <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4">
         <h1 className="text-2xl font-bold text-gray-900">Applications</h1>
         <Link
           to="/applications/new"
@@ -57,7 +57,7 @@ const AppList = () => {
         >
           <Plus size={18} /> Add application
         </Link>
-      </div>
+      </div> */}
 
       {/* Filters Bar */}
       <div className="flex flex-col md:flex-row gap-3">
